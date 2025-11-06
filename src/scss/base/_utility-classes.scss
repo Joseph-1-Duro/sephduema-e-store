@@ -1,0 +1,30 @@
+.content-wrapper {
+    margin-inline: auto;
+    width: min(1200px, 100% - 3rem);
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    white-space: none;
+}
+
+.flex {
+    display: flex;
+}
+
+.grid {
+    display: grid;
+}
+
+.d-block {
+    display: block;
+}
+
+.t-uppercase {
+    text-transform: uppercase;
+}

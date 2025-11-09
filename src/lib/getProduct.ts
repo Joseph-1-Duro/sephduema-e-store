@@ -1,5 +1,6 @@
+import { Product } from "@/types"
 import { products } from "./product"
 
-export const getAllProducts = () => {
+export const getAllProducts = (): Product[] => {
     return products
 }

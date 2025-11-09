@@ -17,5 +17,6 @@ export type CartStore = {
     items: CartItem[];
     totalPrice?: number;
     totalItemQuantity?: number;
-    emptyCart: () => void
+    emptyCart: () => void;
+    addToCart: () => void;
 }

@@ -1,5 +1,9 @@
 export default function FeaturedSection() {
   return (
-    <div>FeaturedSection</div>
+    <section>
+      <div className="content-wrapper">
+        Featured Section
+      </div>
+    </section>
   )
 }

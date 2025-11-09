@@ -3,6 +3,7 @@ import { Metadata } from "next";
 
 import "../scss/style.scss"
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 export const metadata: Metadata = {
   title: "Sephduema's Store",
@@ -22,6 +23,7 @@ export default function RootLayout({
           <Navbar />
         </header>
         {children}
+        <Footer />
       </body>
     </html>
   );
